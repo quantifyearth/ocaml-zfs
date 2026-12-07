@@ -23,6 +23,7 @@
  (depends 
    ocaml 
    dune
+   dune-configurator
    ctypes
    (mdx :with-test))
  (tags

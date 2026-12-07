@@ -11,6 +11,7 @@ bug-reports: "https://github.com/patricoferris/ocaml-zfs/issues"
 depends: [
   "ocaml"
   "dune" {>= "3.15"}
+  "dune-configurator"
   "ctypes"
   "mdx" {with-test}
   "odoc" {with-doc}
